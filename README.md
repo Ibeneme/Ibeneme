@@ -1,20 +1,29 @@
-# Hi there! 👋 I’m Ibeneme Ikenna
+# Ibeneme Ikenna
 
-Software Developer || Full-Stack Developer (Java & MERN Stack — MongoDB, Express.js, React.js, Node.js, Angular, and Ionic) || Mobile App Developer (Swift, Java, & React Native)
+**Mobile and full-stack engineer in Port Harcourt, Nigeria.** I build React Native apps, Next.js products and the Node.js services behind them, mostly for logistics, fintech, healthcare and education.
 
-# About Me
+[Portfolio](https://me-eight-roan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikennaibeneme) · [X](https://twitter.com/ibeneme)
 
-🚀 Hey there! I’m a passionate software engineer with expertise across multiple stacks, from full-stack web development to mobile app development. I thrive on building innovative solutions that push the boundaries of what’s possible.
+## Live in the app stores
 
-🌐 On the web side, I’m proficient in Java, Express.js, TypeScript, React.js, Vue.js, Next.js, Angular, and Ionic. Whether it’s crafting robust APIs, architecting scalable backend systems, or diving into modern frontend technologies, I love bringing ideas to life on the web.
+| App | What it does | Get it |
+|---|---|---|
+| **Pickars** | Book a dispatch rider and track the delivery live | [iOS](https://apps.apple.com/us/app/pickars/id6746796884) · [Android](https://play.google.com/store/apps/details?id=com.pickars.app) |
+| **Pickars Riders** | The driver side of the same platform | [iOS](https://apps.apple.com/us/app/pickars-riders/id6748903962) · [Android](https://play.google.com/store/apps/details?id=com.pickars.drivers) |
+| **SkyPay Africa** | Digital wallet for transfers and bill payments | [iOS](https://apps.apple.com/us/app/skypay-africa/id6758510766) · [Android](https://play.google.com/store/apps/details?id=com.skypayafrica.app) |
 
-📱 When it comes to mobile app development, I’m your go-to guy. With skills in Swift, Java, Objective-C, and React Native, I have the tools to create seamless, intuitive mobile experiences across iOS and Android platforms. My experience with Ionic allows me to develop hybrid mobile applications that provide an engaging user experience.
+## Selected code
 
-🧠 Currently, I’m part of the talented team behind Africa’s leading AI, ‘CHATWAZOBIA AI’. We’re committed to transforming how people engage with technology. By harnessing the potential of artificial intelligence, we’re creating innovative solutions that truly matter. Our goal is to break language barriers and facilitate global connections by making chat translation seamless across all languages.
+- **[ChatWazobia AI](https://github.com/Ibeneme/Chatwazobia-AI-web)**: chat and calls with live translation across Nigerian and world languages. The [API](https://github.com/Ibeneme/ChatWazobia-server) uses Express, Socket.IO and MongoDB. [Site](https://chatwazobia-ai-web.vercel.app)
+- **[Medicules](https://github.com/Ibeneme/medicules)**: hospital management covering clinical notes, billing, lab, pharmacy and wards. [Site](https://medicules.vercel.app)
+- **[Pickars Web](https://github.com/Ibeneme/pickars_web)**: marketing site, admin console and investor portal in one Next.js app. [Site](https://pickars-web.vercel.app)
+- **[Yare Height](https://github.com/Ibeneme/iyare)**: live online classes for primary and secondary students, with its own [API](https://github.com/Ibeneme/yare-server). [Site](https://www.yareheightlearninghub.com)
+- **[One Community Home Health](https://github.com/Ibeneme/och)**: multilingual site and admin for a Texas home health agency. [Site](https://one-community-one.vercel.app)
 
-👨‍💻 Whether it’s coding up a storm, collaborating with like-minded individuals, or diving deep into the latest tech trends, I’m always up for a challenge. Let’s connect and build something amazing together!
+## What I work with
 
+**Mobile:** React Native, Expo, TypeScript
+**Web:** React, Next.js, Tailwind CSS, Redux Toolkit
+**Backend:** Node.js, Express, MongoDB, Socket.IO, Paystack
 
-⚡ Fun fact: When I’m not coding, you can find me exploring the great outdoors or experimenting with new recipes in the kitchen. And yes, even in my downtime, I’m always thinking about ways to innovate and create.
-
-
+Open to mobile and full-stack work. [LinkedIn](https://www.linkedin.com/in/ikennaibeneme) is the best place to reach me.
