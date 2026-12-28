@@ -25,7 +25,7 @@
 <tr><td><b><a href="https://github.com/Ibeneme/react-native-headwind">Headwind</a></b></td><td>Tailwind CSS classes for React Native and Expo Go, with dark mode, themes and ready-made animations</td><td><a href="https://www.npmjs.com/package/react-native-headwind">npm</a> · <a href="https://github.com/Ibeneme/react-native-headwind/blob/main/docs/README.md">Docs</a></td></tr>
 <tr><td><b><a href="https://github.com/Ibeneme/onecall">OneCall Kit</a></b></td><td>Voice calls, video calls and chat for React, React Native, Expo and Node.js</td><td><a href="https://www.npmjs.com/package/onecall-kit">npm</a> · <a href="https://github.com/Ibeneme/onecall/blob/main/docs/README.md">Docs</a></td></tr>
 <tr><td><b><a href="https://github.com/Ibeneme/ferro">FerroJS</a></b></td><td>Web framework: ordinary React and TypeScript, served by an engine written in Rust. Early release</td><td><a href="https://github.com/Ibeneme/ferro">GitHub</a> · <a href="https://github.com/Ibeneme/ferro/blob/main/docs/README.md">Docs</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/oxiwire">Oxiwire</a></b></td><td>Real-time library: Rust sockets, rooms and WebRTC signaling with a JavaScript API. Early release</td><td><a href="https://github.com/Ibeneme/oxiwire">GitHub</a> · <a href="https://github.com/Ibeneme/oxiwire#readme">Docs</a></td></tr>
+<tr><td><b><a href="https://github.com/Ibeneme/archilles">Archilles</a></b></td><td>Real-time library: Rust sockets, rooms and WebRTC signaling with a JavaScript API. Early release</td><td><a href="https://github.com/Ibeneme/archilles">GitHub</a> · <a href="https://github.com/Ibeneme/archilles#readme">Docs</a></td></tr>
 </table>
 
 ### For Nigerian apps
@@ -59,7 +59,7 @@
 <tr><td><b>Kokohor Circle</b></td><td>A private space for your closest people. Website, mobile app and API, all built by me</td><td><a href="https://github.com/benson-ogholi/kindred-web">Web</a> · <a href="https://github.com/benson-ogholi/kindred-app">App</a> · <a href="https://github.com/benson-ogholi/kindred-server">API</a></td></tr>
 <tr><td><b>YaraCheck</b></td><td>Registry for stolen items, missing people and scam accounts, in seven languages. React, TypeScript and Supabase</td><td><a href="https://github.com/Ibeneme/yara_check">Code</a> · <a href="https://www.yaracheck.com">Site</a></td></tr>
 <tr><td><b>Medicules</b></td><td>Hospital management: clinical notes, billing, lab, pharmacy and wards</td><td><a href="https://github.com/Ibeneme/medicules">Code</a> · <a href="https://www.medicules.com">Site</a></td></tr>
-<tr><td><b>Pickars Web</b></td><td>Marketing site, admin console and investor portal in one Next.js app</td><td><a href="https://github.com/Ibeneme/pickars_web">Code</a> · <a href="https://www.pickars.com">Site</a></td></tr>
+<tr><td><b>Pickars Web</b></td><td>Marketing site, admin console and investor portal in one Next.js app</td><td><a href="https://github.com/Pickars-Courier-Limited/pickars-web">Code</a> · <a href="https://www.pickars.com">Site</a></td></tr>
 <tr><td><b>Yare Height Learning Hub</b></td><td>Live online classes for primary and secondary students</td><td><a href="https://github.com/Ibeneme/yare-heights-learning-hub">Web</a> · <a href="https://github.com/Ibeneme/yare-server">API</a> · <a href="https://www.yareheightlearninghub.com">Site</a></td></tr>
 <tr><td><b>One Community Home Health</b></td><td>Multilingual site and admin for a Texas home health agency</td><td><a href="https://github.com/Ibeneme/och">Code</a> · <a href="https://one-community-one.vercel.app">Site</a></td></tr>
 </table>
