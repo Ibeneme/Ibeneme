@@ -1,6 +1,6 @@
 # Ibeneme Ikenna
 
-**Mobile and full-stack engineer in Port Harcourt, Nigeria.** I build React Native apps, Next.js products and the Node.js services behind them, mostly for logistics, fintech, healthcare and education.
+**Builder. Mobile and full-stack engineer in Port Harcourt, Nigeria.** I build React Native apps, Next.js products and the Node.js services behind them, mostly for logistics, fintech, healthcare and education. I also make open-source tools for other developers.
 
 [Portfolio](https://me-eight-roan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikennaibeneme) · [X](https://twitter.com/ibeneme)
 
@@ -17,6 +17,28 @@
 | **YaraCheck** | Report stolen items and check before you buy | [Web](https://www.yaracheck.com) |
 | **Saceek International** | Company site for a Port Harcourt food maker | [Web](https://www.saceek.com) |
 
+## Open source
+
+**New in December 2026**
+
+| Project | What it does | Get it |
+|---|---|---|
+| **[Headwind](https://github.com/Ibeneme/react-native-headwind)** | Tailwind CSS classes for React Native and Expo Go, with dark mode, themes and ready-made animations | [npm](https://www.npmjs.com/package/react-native-headwind) · [Docs](https://github.com/Ibeneme/react-native-headwind/blob/main/docs/README.md) |
+| **[OneCall Kit](https://github.com/Ibeneme/onecall)** | Voice calls, video calls and chat for React, React Native, Expo and Node.js | [npm](https://www.npmjs.com/package/onecall-kit) |
+| **[FerroJS](https://github.com/Ibeneme/ferro)** | Web framework: ordinary React and TypeScript, served by an engine written in Rust. Early release | [GitHub](https://github.com/Ibeneme/ferro) |
+| **[Oxiwire](https://github.com/Ibeneme/oxiwire)** | Real-time library: Rust sockets, rooms and WebRTC signaling with a JavaScript API. Early release | [GitHub](https://github.com/Ibeneme/oxiwire) |
+
+**For Nigerian apps**
+
+- **[kobo-js](https://github.com/Ibeneme/kobo-js)**: exact naira and kobo amounts. [npm](https://www.npmjs.com/package/kobo-js)
+- **[naija-phone](https://github.com/Ibeneme/naija-phone)**: cleans up Nigerian phone numbers. [npm](https://www.npmjs.com/package/naija-phone)
+- **[nuban-check](https://github.com/Ibeneme/nuban-check)**: catches typing mistakes in bank account numbers, offline. [npm](https://www.npmjs.com/package/nuban-check)
+- **[paystack-verify](https://github.com/Ibeneme/paystack-verify)**: checks that a webhook really came from Paystack. [npm](https://www.npmjs.com/package/paystack-verify)
+
+**Command-line tools**
+
+Small Rust command-line tools, each doing one job: [git-heavy](https://github.com/Ibeneme/git-heavy), [git-stray](https://github.com/Ibeneme/git-stray), [git-grump](https://github.com/Ibeneme/git-grump), [envowed](https://github.com/Ibeneme/envowed), [casetrap](https://github.com/Ibeneme/casetrap), [localegap](https://github.com/Ibeneme/localegap) and [mdsnag](https://github.com/Ibeneme/mdsnag).
+
 ## Selected code
 
 - **[ChatWazobia AI](https://github.com/Ibeneme/Chatwazobia-AI-web)**: chat and calls with live translation across Nigerian and world languages. The [API](https://github.com/Ibeneme/ChatWazobia-server) uses Express, Socket.IO and MongoDB. [Site](https://chatwazobia-ai-web.vercel.app)
@@ -27,14 +49,11 @@
 - **[Yare Height](https://github.com/Ibeneme/iyare)**: live online classes for primary and secondary students, with its own [API](https://github.com/Ibeneme/yare-server). [Site](https://www.yareheightlearninghub.com)
 - **[One Community Home Health](https://github.com/Ibeneme/och)**: multilingual site and admin for a Texas home health agency. [Site](https://one-community-one.vercel.app)
 
-## Open source
-
-Small Rust command-line tools, each doing one job: [git-heavy](https://github.com/Ibeneme/git-heavy), [git-stray](https://github.com/Ibeneme/git-stray), [git-grump](https://github.com/Ibeneme/git-grump), [envowed](https://github.com/Ibeneme/envowed), [casetrap](https://github.com/Ibeneme/casetrap), [localegap](https://github.com/Ibeneme/localegap) and [mdsnag](https://github.com/Ibeneme/mdsnag).
-
 ## What I work with
 
 **Mobile:** React Native, Expo, TypeScript
 **Web:** React, Next.js, Tailwind CSS, Redux Toolkit
 **Backend:** Node.js, Express, MongoDB, Supabase, Socket.IO, Paystack
+**Tools:** Rust
 
 Open to mobile and full-stack work. [LinkedIn](https://www.linkedin.com/in/ikennaibeneme) is the best place to reach me.
