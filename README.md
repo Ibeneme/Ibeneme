@@ -46,7 +46,7 @@
 <tr><td><b>YaraCheck</b></td><td>Registry for stolen items, missing people and scam accounts, in seven languages. React, TypeScript and Supabase</td><td><a href="https://github.com/Ibeneme/yara_check">Code</a> · <a href="https://www.yaracheck.com">Site</a></td></tr>
 <tr><td><b>Medicules</b></td><td>Hospital management: clinical notes, billing, lab, pharmacy and wards</td><td><a href="https://github.com/Ibeneme/medicules">Code</a> · <a href="https://www.medicules.com">Site</a></td></tr>
 <tr><td><b>Pickars Web</b></td><td>Marketing site, admin console and investor portal in one Next.js app</td><td><a href="https://github.com/Pickars-Courier-Limited/pickars-web">Code</a> · <a href="https://www.pickars.com">Site</a></td></tr>
-<tr><td><b>Yare Height Learning Hub</b></td><td>Live online classes for primary and secondary students</td><td><a href="https://github.com/Ibeneme/yare-heights-learning-hub">Web</a> · <a href="https://github.com/Ibeneme/yare-server">API</a> · <a href="https://www.yareheightlearninghub.com">Site</a></td></tr>
+<tr><td><b>Yare Height Learning Hub</b></td><td>Live online classes for primary and secondary students</td><td><a href="https://github.com/Ibeneme/yare-heights-learning-hub">Web</a> · <a href="https://github.com/Ibeneme/yare-server">API</a> · <a href="https://yare-t04i.onrender.com">Site</a></td></tr>
 <tr><td><b>One Community Home Health</b></td><td>Multilingual site and admin for a Texas home health agency</td><td><a href="https://github.com/Ibeneme/och">Code</a> · <a href="https://one-community-one.vercel.app">Site</a></td></tr>
 </table>
 
