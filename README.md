@@ -23,7 +23,7 @@
 <table>
 <tr><th align="left" width="240">Project</th><th align="left" width="420">What it does</th><th align="left" width="180">Get it</th></tr>
 <tr><td><b><a href="https://github.com/Ibeneme/react-native-headwind">Headwind</a></b></td><td>Tailwind CSS classes for React Native and Expo Go, with dark mode, themes and ready-made animations</td><td><a href="https://www.npmjs.com/package/react-native-headwind">npm</a> · <a href="https://github.com/Ibeneme/react-native-headwind/blob/main/docs/README.md">Docs</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/onecall">OneCall Kit</a></b></td><td>Voice calls, video calls and chat for React, React Native, Expo and Node.js</td><td><a href="https://www.npmjs.com/package/onecall-kit">npm</a></td></tr>
+<tr><td><b><a href="https://github.com/Ibeneme/onecall">OneCall Kit</a></b></td><td>Voice calls, video calls and chat for React, React Native, Expo and Node.js</td><td><a href="https://www.npmjs.com/package/onecall-kit">npm</a> · <a href="https://github.com/Ibeneme/onecall/blob/main/docs/README.md">Docs</a></td></tr>
 <tr><td><b><a href="https://github.com/Ibeneme/ferro">FerroJS</a></b></td><td>Web framework: ordinary React and TypeScript, served by an engine written in Rust. Early release</td><td><a href="https://github.com/Ibeneme/ferro">GitHub</a></td></tr>
 <tr><td><b><a href="https://github.com/Ibeneme/oxiwire">Oxiwire</a></b></td><td>Real-time library: Rust sockets, rooms and WebRTC signaling with a JavaScript API. Early release</td><td><a href="https://github.com/Ibeneme/oxiwire">GitHub</a></td></tr>
 </table>
