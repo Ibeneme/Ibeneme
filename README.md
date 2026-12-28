@@ -38,19 +38,6 @@
 <tr><td><b><a href="https://github.com/Ibeneme/paystack-verify">paystack-verify</a></b></td><td>Checks that a webhook really came from Paystack, and stops repeats</td><td><a href="https://www.npmjs.com/package/paystack-verify">npm</a></td></tr>
 </table>
 
-### Command-line tools, written in Rust
-
-<table>
-<tr><th align="left" width="240">Tool</th><th align="left" width="420">What it does</th><th align="left" width="180">Get it</th></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/git-heavy">git-heavy</a></b></td><td>Finds the files that make a git repository big, even deleted ones</td><td><a href="https://github.com/Ibeneme/git-heavy">GitHub</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/git-stray">git-stray</a></b></td><td>Finds uncommitted, unpushed and stashed work across all your repositories</td><td><a href="https://github.com/Ibeneme/git-stray">GitHub</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/git-grump">git-grump</a></b></td><td>Grades your commit messages, and grumbles about the bad ones</td><td><a href="https://github.com/Ibeneme/git-grump">GitHub</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/envowed">envowed</a></b></td><td>Finds environment variables missing from your <code>.env.example</code></td><td><a href="https://github.com/Ibeneme/envowed">GitHub</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/casetrap">casetrap</a></b></td><td>Finds file name case mistakes that break builds on Linux</td><td><a href="https://github.com/Ibeneme/casetrap">GitHub</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/localegap">localegap</a></b></td><td>Finds missing translations and broken placeholders in JSON language files</td><td><a href="https://github.com/Ibeneme/localegap">GitHub</a></td></tr>
-<tr><td><b><a href="https://github.com/Ibeneme/mdsnag">mdsnag</a></b></td><td>Finds broken links, images and anchors in Markdown</td><td><a href="https://github.com/Ibeneme/mdsnag">GitHub</a></td></tr>
-</table>
-
 ## Selected code
 
 <table>
