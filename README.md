@@ -2,7 +2,7 @@
 
 **Builder. Mobile and full-stack engineer in Port Harcourt, Nigeria.** I build React Native apps, Next.js products and the Node.js services behind them, mostly for logistics, fintech, healthcare and education. I also write Rust, and make open-source tools for other developers.
 
-[Portfolio](https://me-eight-roan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikennaibeneme) · [X](https://twitter.com/ibeneme)
+[Portfolio](https://www.ibeneme.com) · [LinkedIn](https://www.linkedin.com/in/ikennaibeneme) · [X](https://twitter.com/ibeneme)
 
 ## Live products
 
@@ -43,7 +43,6 @@
 <table>
 <tr><th align="left" width="240">Project</th><th align="left" width="420">What it is</th><th align="left" width="180">See it</th></tr>
 <tr><td><b>ChatWazobia AI</b></td><td>Chat and calls with live translation. Express, Socket.IO and MongoDB behind it</td><td><a href="https://github.com/Ibeneme/Chatwazobia-AI-web">Web</a> · <a href="https://github.com/Ibeneme/ChatWazobia-server">API</a> · <a href="https://chatwazobia-ai-web.vercel.app">Site</a></td></tr>
-<tr><td><b>Kokohor Circle</b></td><td>A private space for your closest people. Website, mobile app and API, all built by me</td><td><a href="https://github.com/benson-ogholi/kindred-web">Web</a> · <a href="https://github.com/benson-ogholi/kindred-app">App</a> · <a href="https://github.com/benson-ogholi/kindred-server">API</a></td></tr>
 <tr><td><b>YaraCheck</b></td><td>Registry for stolen items, missing people and scam accounts, in seven languages. React, TypeScript and Supabase</td><td><a href="https://github.com/Ibeneme/yara_check">Code</a> · <a href="https://www.yaracheck.com">Site</a></td></tr>
 <tr><td><b>Medicules</b></td><td>Hospital management: clinical notes, billing, lab, pharmacy and wards</td><td><a href="https://github.com/Ibeneme/medicules">Code</a> · <a href="https://www.medicules.com">Site</a></td></tr>
 <tr><td><b>Pickars Web</b></td><td>Marketing site, admin console and investor portal in one Next.js app</td><td><a href="https://github.com/Pickars-Courier-Limited/pickars-web">Code</a> · <a href="https://www.pickars.com">Site</a></td></tr>
