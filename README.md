@@ -11,13 +11,9 @@
 <tr><td><b>Pickars</b></td><td>Book a dispatch rider and track the delivery live</td><td><a href="https://www.pickars.com">Web</a> · <a href="https://apps.apple.com/us/app/pickars/id6746796884">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.pickars.app">Android</a></td></tr>
 <tr><td><b>Pickars Riders</b></td><td>The driver side of the same platform</td><td><a href="https://apps.apple.com/us/app/pickars-riders/id6748903962">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.pickars.drivers">Android</a></td></tr>
 <tr><td><b>SkyPay Africa</b></td><td>Digital wallet for transfers and bill payments</td><td><a href="https://apps.apple.com/us/app/skypay-africa/id6758510766">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.skypayafrica.app">Android</a></td></tr>
-<tr><td><b>Kokohor Circle</b></td><td>A private space for your closest people</td><td><a href="https://www.kokohorcircle.com">Web</a> · <a href="https://play.google.com/store/apps/details?id=com.kokohor.app">Android</a></td></tr>
-<tr><td><b>Watalopia</b></td><td>Save together, pool funds, take loans and earn dividends</td><td><a href="https://www.watalopia.com">Web</a> · <a href="https://play.google.com/store/apps/details?id=com.watalopia.app">Android</a></td></tr>
-<tr><td><b>Colsphere</b></td><td>Connects artists, fans and record labels</td><td><a href="https://colsphere.com">Web</a> · <a href="https://play.google.com/store/apps/details?id=com.colz.app">Android</a></td></tr>
 <tr><td><b>ChatWazobia AI</b></td><td>Chat and call with live translation across Nigerian and world languages</td><td><a href="https://chatwazobia-ai-web.vercel.app">Web</a></td></tr>
 <tr><td><b>Yare Height Learning Hub</b></td><td>Live online classes, homework and progress tracking for primary and secondary students</td><td><a href="https://github.com/Ibeneme/yare-heights-learning-hub">Code</a></td></tr>
 <tr><td><b>YaraCheck</b></td><td>Report stolen items and check before you buy</td><td><a href="https://www.yaracheck.com">Web</a></td></tr>
-<tr><td><b>Saceek International</b></td><td>Company site for a Port Harcourt food maker</td><td><a href="https://www.saceek.com">Web</a></td></tr>
 </table>
 
 ## Open source
